@@ -1,0 +1,64 @@
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
+
+header {
+    background-color: #0f172a; color: #ffffff; padding: 18px 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); position: sticky; top: 0; z-index: 1000;
+}
+.logo { font-size: 26px; font-weight: 800; color: #38bdf8; letter-spacing: 1px; }
+nav ul { list-style: none; display: flex; }
+nav ul li { margin-left: 25px; }
+nav ul li a { color: #94a3b8; text-decoration: none; font-weight: 600; font-size: 15px; transition: all 0.3s ease; }
+nav ul li a:hover, nav ul li a.active { color: #38bdf8; text-shadow: 0 0 10px rgba(56, 189, 248, 0.5); }
+
+main { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+.hero {
+    background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.8)), 
+                url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1200') no-repeat center center/cover;
+    color: white; text-align: center; padding: 80px 20px; border-radius: 16px; margin-bottom: 40px;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.15);
+}
+.hero h1 { font-size: 40px; font-weight: 800; margin-bottom: 12px; }
+.hero p { font-size: 18px; color: #38bdf8; }
+
+.hot-news h2 { font-size: 24px; margin-bottom: 25px; color: #0f172a; border-left: 6px solid #38bdf8; padding-left: 12px; }
+.news-grid { display: flex; gap: 25px; }
+.news-card { background: #ffffff; border-radius: 12px; flex: 1; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; border: 1px solid #e2e8f0; display: flex; flex-direction: column; overflow: hidden; }
+.news-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+.news-img { width: 100%; height: 180px; object-fit: cover; }
+.card-body { padding: 20px; }
+.news-card h3 a { color: #1e293b; text-decoration: none; font-size: 18px; font-weight: 700; transition: color 0.2s; }
+.news-card h3 a:hover { color: #38bdf8; }
+.news-card p { margin-top: 12px; color: #64748b; font-size: 14px; }
+
+.sitemap-section { background: #f1f5f9; padding: 30px; border-radius: 12px; margin-top: 40px; border: 1px solid #e2e8f0; }
+.sitemap-section h2 { color: #0f172a; margin-bottom: 15px; }
+.sitemap-section ul { margin-left: 25px; }
+.sitemap-section a { color: #0284c7; text-decoration: none; font-weight: 600; }
+.sitemap-section a:hover { text-decoration: underline; }
+
+.content-detail { background: #ffffff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); }
+.meta { color: #94a3b8; font-size: 14px; margin-bottom: 25px; }
+.detail-img { width: 100%; max-height: 450px; object-fit: cover; border-radius: 12px; margin-bottom: 25px; }
+
+.comment-section { margin-top: 40px; border-top: 2px solid #e2e8f0; padding-top: 30px; }
+.comment { background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #0f172a; }
+#comment-form input, #comment-form textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #cbd5e1; border-radius: 8px; outline: none; }
+#comment-form input:focus, #comment-form textarea:focus { border-color: #38bdf8; }
+#comment-form button { background-color: #0f172a; color: white; border: none; padding: 12px 28px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+#comment-form button:hover { background-color: #38bdf8; color: #0f172a; }
+
+.login-container { display: flex; justify-content: center; align-items: center; min-height: 55vh; }
+.login-box { background: #ffffff; padding: 40px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 420px; border: 1px solid #e2e8f0; }
+.login-box h2 { text-align: center; margin-bottom: 30px; color: #0f172a; font-weight: 800; }
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; margin-bottom: 8px; font-weight: 600; color: #475569; }
+.input-group input { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; }
+.login-box button { width: 100%; padding: 14px; background-color: #0f172a; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+.login-box button:hover { background-color: #1e293b; }
+
+footer { background-color: #0f172a; color: #64748b; text-align: center; padding: 25px; margin-top: 60px; font-size: 14px; border-top: 1px solid #1e293b; }
